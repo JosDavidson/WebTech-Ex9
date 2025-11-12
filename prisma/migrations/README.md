@@ -1,0 +1,1 @@
+# This file contains documentation for database migrations.
